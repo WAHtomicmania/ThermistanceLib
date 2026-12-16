@@ -6,7 +6,7 @@ Thermistor::Thermistor(double Rref, double R0, double Beta, unsigned samplingBit
 {
     this->Rref = Rref; //value of the Thermistor in Ohms
     this->R0 = R0; //value of the regular resistance in Ohms
-    this->Beta = Beta; //beta, see your thermistor's documentation to find
+    this->Beta = Beta; //beta, see your thermistor's reference to find
     this->samplingBitsNumber = samplingBitsNumber;
     this->Vcc = Vcc; //voltage you send through your thermistor
     this->T0 = T0; //thermistor's reference temperature, in Kelvin
